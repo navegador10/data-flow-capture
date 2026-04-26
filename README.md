@@ -173,7 +173,7 @@ Se establecieron criterios claros en cada historia de usuario para facilitar la 
 
 ## 🎥 Video Pitch
 
-(Agregar enlace aquí)
+//
 
 ---
 
